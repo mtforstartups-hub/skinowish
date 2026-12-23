@@ -119,11 +119,11 @@ async function TreatmentDetailContent({
   return (
     <>
       {/* Hero header */}
-      <section className="w-full border-b border-gold/35 bg-ivory py-12 lg:py-20">
+      <section className="w-full border-b border-gold/35 bg-ivory py-8 sm:py-12 lg:py-20">
         <div className="container-editorial">
           <nav
             aria-label="Breadcrumb"
-            className="mb-8 text-[0.9rem] text-slate"
+            className="mb-5 text-[0.875rem] text-slate sm:mb-8 sm:text-[0.9rem]"
           >
             <Link href="/" className="link-editorial">
               Home
@@ -135,20 +135,20 @@ async function TreatmentDetailContent({
             <span aria-hidden="true">/</span> {treatment.title}
           </nav>
 
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
-            <div className="space-y-5 lg:col-span-7">
-              <p className="text-[0.8rem] font-semibold uppercase tracking-[0.16em] text-crimson">
+          <div className="grid grid-cols-1 items-center gap-7 sm:gap-10 lg:grid-cols-12 lg:gap-14">
+            <div className="space-y-4 sm:space-y-5 lg:col-span-7">
+              <p className="text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-crimson sm:text-[0.8rem] sm:tracking-[0.16em]">
                 {treatment.patientConcern}
               </p>
               <h1>{treatment.title}</h1>
               <DecorativeRule />
-              <p className="prose-measure text-[1.1rem] leading-relaxed text-slate">
+              <p className="prose-measure text-[1rem] leading-relaxed text-slate sm:text-[1.1rem]">
                 {treatment.overview}
               </p>
-              <div className="flex flex-wrap items-center gap-3 pt-2">
+              <div className="flex flex-col gap-3 pt-1 sm:flex-row sm:flex-wrap sm:items-center sm:pt-2">
                 <Link
                   href={`/book?treatment=${treatment.slug}`}
-                  className="btn-primary"
+                  className="btn-primary w-full sm:w-auto"
                 >
                   Book a consultation
                 </Link>
@@ -156,7 +156,7 @@ async function TreatmentDetailContent({
                   href={buildWhatsAppUrl(whatsappMessage)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-outline"
+                  className="btn-outline w-full sm:w-auto"
                 >
                   <WhatsAppIcon className="h-4 w-4" />
                   Ask on WhatsApp

@@ -23,32 +23,32 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <>
-      <section className="w-full border-b border-gold/35 bg-ivory py-12 lg:py-16">
+      <section className="w-full border-b border-gold/35 bg-ivory py-8 sm:py-12 lg:py-16">
         <div className="container-wide space-y-4">
-          <nav aria-label="Breadcrumb" className="text-[0.9rem] text-slate">
+          <nav aria-label="Breadcrumb" className="text-[0.875rem] text-slate sm:text-[0.9rem]">
             <Link href="/" className="link-editorial">
               Home
             </Link>{" "}
             <span aria-hidden="true">/</span> Contact
           </nav>
-          <p className="text-[0.8rem] font-semibold uppercase tracking-[0.16em] text-crimson">
+          <p className="text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-crimson sm:text-[0.8rem] sm:tracking-[0.16em]">
             Visit Skin O&apos; Wish
           </p>
           <h1>Contact &amp; clinic directions</h1>
           <DecorativeRule />
-          <p className="prose-measure text-[1.0625rem] text-slate">
+          <p className="prose-measure text-[1rem] text-slate sm:text-[1.0625rem]">
             Find us on Sardhana Rd near St Francis&apos; Convent School in
             Kanker Khera, Meerut Cantt. Open 10:00 AM – 8:00 PM all days.
           </p>
         </div>
       </section>
 
-      <section className="w-full bg-porcelain py-14 lg:py-20">
-        <div className="container-wide grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
+      <section className="w-full bg-porcelain py-10 sm:py-14 lg:py-20">
+        <div className="container-wide grid grid-cols-1 items-start gap-8 sm:gap-12 lg:grid-cols-12">
           {/* Left: Details + exterior + map */}
-          <div className="space-y-8 lg:col-span-6">
-            <div className="overflow-hidden rounded-md border border-gold/55 bg-surface p-2">
-              <div className="relative aspect-[1728/778] w-full overflow-hidden rounded-sm">
+          <div className="space-y-6 sm:space-y-8 lg:col-span-6">
+            <div className="overflow-hidden rounded-md border border-gold/55 bg-surface p-1.5 sm:p-2">
+              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-sm sm:aspect-[16/9] lg:aspect-[1728/778]">
                 <Image
                   src="/images/clinic-exterior.avif"
                   alt="Exterior frontage of Skin O' Wish Aesthetic Clinic on Sardhana Rd, Meerut Cantt"

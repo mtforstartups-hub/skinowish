@@ -33,20 +33,20 @@ export default function BookPage({
 }) {
   return (
     <>
-      <section className="w-full border-b border-gold/35 bg-ivory py-12 lg:py-16">
+      <section className="w-full border-b border-gold/35 bg-ivory py-8 sm:py-12 lg:py-16">
         <div className="container-editorial space-y-4">
-          <nav aria-label="Breadcrumb" className="text-[0.9rem] text-slate">
+          <nav aria-label="Breadcrumb" className="text-[0.875rem] text-slate sm:text-[0.9rem]">
             <Link href="/" className="link-editorial">
               Home
             </Link>{" "}
             <span aria-hidden="true">/</span> Book a Consultation
           </nav>
-          <p className="text-[0.8rem] font-semibold uppercase tracking-[0.16em] text-crimson">
+          <p className="text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-crimson sm:text-[0.8rem] sm:tracking-[0.16em]">
             Appointments &middot; Meerut Cantt
           </p>
           <h1>Book a consultation</h1>
           <DecorativeRule />
-          <p className="prose-measure text-[1.0625rem] text-slate">
+          <p className="prose-measure text-[1rem] text-slate sm:text-[1.0625rem]">
             We are open every day from 10:00 AM to 8:00 PM. Call or message us
             on WhatsApp for the fastest confirmation, or prepare your booking
             details below.
@@ -54,8 +54,8 @@ export default function BookPage({
         </div>
       </section>
 
-      <section className="w-full bg-porcelain py-14 lg:py-20">
-        <div className="container-editorial grid grid-cols-1 items-start gap-12 lg:grid-cols-12">
+      <section className="w-full bg-porcelain py-10 sm:py-14 lg:py-20">
+        <div className="container-editorial grid grid-cols-1 items-start gap-8 sm:gap-12 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <Suspense fallback={<AppointmentForm />}>
               <PreselectedBookingForm searchParams={searchParams} />

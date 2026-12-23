@@ -226,24 +226,26 @@ export function AppointmentForm({
   }
 
   return (
-    <div className="rounded-md border border-gold/50 bg-surface p-6 sm:p-8 lg:p-9">
-      <div className="mb-6">
-        <h3 className="font-display text-[1.75rem] font-normal text-forest">
+    <div className="rounded-md border border-gold/50 bg-surface p-5 sm:p-8 lg:p-9">
+      <div className="mb-5 sm:mb-6">
+        <h3 className="font-display text-[1.55rem] font-normal text-forest sm:text-[1.75rem]">
           {heading}
         </h3>
-        <p className="mt-2 text-[0.975rem] text-slate">{subheading}</p>
+        <p className="mt-1.5 text-[0.95rem] text-slate sm:mt-2 sm:text-[0.975rem]">
+          {subheading}
+        </p>
       </div>
 
       {formError && (
         <div
           role="alert"
-          className="mb-5 rounded-md border border-crimson bg-ivory px-4 py-3 text-[0.95rem] font-medium text-crimson"
+          className="mb-4 rounded-md border border-crimson bg-ivory px-4 py-3 text-[0.925rem] font-medium text-crimson sm:mb-5 sm:text-[0.95rem]"
         >
           {formError}
         </div>
       )}
 
-      <form onSubmit={handleSubmit} noValidate className="space-y-5">
+      <form onSubmit={handleSubmit} noValidate className="space-y-4 sm:space-y-5">
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
           <div>
             <label
@@ -490,36 +492,33 @@ export function AppointmentForm({
         <p className="text-[0.9rem] font-medium text-forest">
           Prefer to book right away?
         </p>
-        <div className="mt-3 flex flex-wrap gap-3">
+        <div className="mt-3 grid grid-cols-2 gap-2.5 sm:flex sm:flex-wrap sm:gap-3">
           <a
             href={buildWhatsAppUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="link-editorial inline-flex items-center gap-1.5 text-[0.95rem]"
+            className="btn-outline min-h-11 w-full px-3 text-[0.9rem] sm:w-auto sm:px-4"
           >
-            <WhatsAppIcon className="h-4 w-4" />
-            WhatsApp {CLINIC.primaryPhoneDisplay}
+            <WhatsAppIcon className="h-4 w-4 shrink-0" />
+            WhatsApp
           </a>
-          <span aria-hidden="true" className="text-gold">
-            &middot;
-          </span>
           <a
             href={CLINIC.primaryPhoneHref}
-            className="link-editorial inline-flex items-center gap-1.5 text-[0.95rem]"
+            className="btn-outline min-h-11 w-full px-3 text-[0.9rem] sm:w-auto sm:px-4"
           >
-            <PhoneIcon className="h-4 w-4" />
-            Call {CLINIC.primaryPhoneDisplay}
-          </a>
-          <span aria-hidden="true" className="text-gold">
-            &middot;
-          </span>
-          <a
-            href={CLINIC.alternatePhoneHref}
-            className="link-editorial inline-flex items-center gap-1.5 text-[0.95rem]"
-          >
-            Alt {CLINIC.alternatePhoneDisplay}
+            <PhoneIcon className="h-4 w-4 shrink-0" />
+            Call clinic
           </a>
         </div>
+        <p className="mt-2.5 text-[0.875rem] text-slate">
+          Alternate number:{" "}
+          <a
+            href={CLINIC.alternatePhoneHref}
+            className="link-editorial text-[0.875rem]"
+          >
+            {CLINIC.alternatePhoneDisplay}
+          </a>
+        </p>
       </div>
     </div>
   );

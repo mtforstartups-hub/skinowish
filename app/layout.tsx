@@ -3,6 +3,7 @@ import { Nunito_Sans, Tenor_Sans } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { MobileActionBar } from "@/components/MobileActionBar";
 import { CLINIC } from "@/lib/clinic";
 
 const tenorSans = Tenor_Sans({
@@ -107,6 +108,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <SiteFooter />
+        <MobileActionBar />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(clinicJsonLd) }}
