@@ -42,3 +42,6 @@ next-env.d.ts
 
 #AI Agents
 .agents/
+
+# source brand assets (copied to public/images/)
+/brand/
